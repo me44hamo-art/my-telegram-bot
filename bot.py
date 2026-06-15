@@ -3,7 +3,7 @@ import logging
 from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, ContextTypes, filters
 
-BOT_TOKEN = os.environ.get("8986406520:AAGdWcQi-4RrWh33neinMsp-pvR1MdG3eZs")
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
 
 AUTO_REPLY_MESSAGE = (
     "السلام عليكم\n"
